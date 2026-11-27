@@ -1,0 +1,7 @@
+{
+  "accuracy": 0.82,
+  "f1_score": 0.8197115384615384,
+  "epochs": 10,
+  "training_samples": 400,
+  "test_samples": 100
+}
